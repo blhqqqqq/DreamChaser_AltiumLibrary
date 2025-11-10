@@ -1,0 +1,11 @@
+- Components
+  - DreamChaser_Connector 各类连接器
+  - DreamChaser_PassiveComponents 各类常见无源（不一定）元件，包括R、L、C、二极管、晶体管等
+- IC
+  - DreamChaser_Controller MCU、FPGA、SOC等及DDR、eMMC等配套元件
+  - DreamChaser_Interface 各类接口芯片，协议转换、PHY等
+  - DreamChaser_Module 各类成品模组，wifi，自研开发板等
+  - DreamChaser_PowerSystem 电力电子相关IC
+  - DreamChaser_Sensor 传感器
+  - DreamChaser_SignalProgress 信号处理相关IC
+  - DreamChaser_Others 其他难以分类的芯片，主要是门电路等
